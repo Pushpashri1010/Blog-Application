@@ -1,0 +1,78 @@
+/* Center the form on the page */
+form {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Heading style */
+form h2 {
+  text-align: center;
+  color: #1b263b;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Input fields style (title, excerpt, image) */
+form input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+form input[type="text"]:focus {
+  border-color: #1b263b;
+}
+
+/* Textarea style (content) */
+form textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: none;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+form textarea:focus {
+  border-color: #1b263b;
+}
+
+/* Button style */
+form button {
+  padding: 12px;
+  background-color: #1b263b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #0f1a2c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    width: 90%;
+    padding: 20px;
+  }
+}
